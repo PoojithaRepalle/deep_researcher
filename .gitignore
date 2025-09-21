@@ -1,0 +1,10 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Node modules
+node_modules/
+
+# Optional system / editor files
+.vscode/
+.DS_Store
