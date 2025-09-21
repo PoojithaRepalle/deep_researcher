@@ -1,0 +1,8 @@
+Federated learning allows multiple hospitals to collaboratively train AI models without sharing patient data. 
+
+Main challenges include:
+
+- Communication overhead: exchanging model updates frequently can be slow.
+- Data heterogeneity: different hospitals have different data distributions.
+- Privacy and security: protecting sensitive patient information is critical.
+- Regulatory compliance: adhering to healthcare regulations across regions.

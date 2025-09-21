@@ -1,0 +1,4 @@
+Security considerations:
+- Encrypt model updates during transmission
+- Use differential privacy techniques
+- Ensure compliance with HIPAA and GDPR

@@ -1,0 +1,5 @@
+Benefits of federated learning in healthcare:
+- Protects patient privacy
+- Enables collaboration across institutions
+- Improves model generalization
+- Reduces the need to centralize sensitive data
